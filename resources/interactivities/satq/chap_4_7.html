@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <link rel="stylesheet" href="../../../css/tailwind.css" />
+
+  <script>
+  const questions = [
+    "Explain the concept of attraction and repulsion between magnets with an example.",
+    "Explain why a freely suspended bar magnet always aligns in the North-South direction.",
+    "Describe the experiment to identify the poles of an unknown magnet.",
+    "Two ring magnets X and Y are arranged as shown in Fig. 4.19. It is observed that the magnet X does not move down further. What could be the possible reason? Suggest a way to bring the magnet X in contact with magnet Y, without pushing either of the magnets.",
+    "Three magnets are arranged on a table in the form of the shape shown in Fig. 4.20. What is the polarity, N or S, at the ends 1, 2, 3, 4 and 6 of the magnets? Polarity of one end (5) is given for you."
+  ];
+</script>
+  <style>
+    @media print {
+      textarea {
+        overflow: hidden !important;
+        box-shadow: none !important;
+      }
+
+      audio[controls] {
+        display: none !important;
+      }
+    }
+
+    h1 {
+      color: rgb(44, 105, 167);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="flex flex-col gap-5 px-4 mx-auto max-w-4xl font-Conv_trebucbd">
+    <header class="py-2">
+      <img class="mx-auto" src="../img/heading-bg.png" alt="" />
+    </header>
+    <main class="flex flex-col gap-5 items-start">
+      <h1 class="text-xl  font-semibold">
+        G. Answer the following questions in detail.
+      </h1>
+      <ol id="questions-list" class="flex flex-col gap-4 px-10 w-full"></ol>
+    </main>
+    <footer class="flex gap-2 justify-end">
+      <button
+        class="py-2 px-4 bg-[url(../resources/interactivities/img/button-bg.png)] bg-center bg-no-repeat bg-contain hover:bg-[url(../resources/interactivities/img/button-bg-hover.png)] min-w-24 font-semibold text-lg print:hidden"
+        id="btn-reset">
+        Reset
+      </button>
+      <button
+        class="py-2 px-4 bg-[url(../resources/interactivities/img/button-bg.png)] bg-center bg-no-repeat bg-contain hover:bg-[url(../resources/interactivities/img/button-bg-hover.png)] min-w-24 font-semibold text-lg print:hidden"
+        onclick="window.print()">
+        Print
+      </button>
+    </footer>
+  </div>
+
+  <div class="hidden">
+    <audio id="audio-intro">
+      <source src="audio/ch_4_6.mp3" type="audio/mp3" />
+    </audio>
+    <audio id="audio-clap">
+      <source src="../../audio/welldone.wav" type="audio/wav" />
+    </audio>
+  </div>
+
+  <script src="./js/satq.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title></title>
+    <link rel="stylesheet" href="../../../css/tailwind.css" />
+
+    <script>
+            const questions = [
+          "Name a daily example of evaporation.",
+"What is the term for water falling to the Earth as rain or snow?",
+"What is the continuous movement of water on the Earth called?",
+"What lowers the freezing point of water?",
+"What forms frost on cold mornings?",
+"Give examples of liquids other than water which evaporate.",
+"How is water present in the solid state in nature?",
+            ];
+          </script>
+    </script>
+    <style>
+      @media print {
+        textarea {
+          overflow: hidden !important;
+          box-shadow: none !important;
+        }
+
+        audio[controls] {
+          display: none !important;
+        }
+      }
+
+      h1 {
+        color: rgb(44, 105, 167);
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="flex flex-col gap-5 px-4 mx-auto max-w-4xl font-Conv_trebucbd">
+      <header class="py-2">
+        <img class="mx-auto" src="../img/heading-bg.png" alt="" />
+      </header>
+      <main class="flex flex-col gap-5 items-start">
+        <h1 class="text-xl font-semibold">
+       F. Answer the following questions in very short.
+        </h1>
+        <ol id="questions-list" class="flex flex-col gap-4 px-10 w-full"></ol>
+      </main>
+      <footer class="flex gap-2 justify-end">
+        <button
+          class="py-2 px-4 bg-[url(../resources/interactivities/img/button-bg.png)] bg-center bg-no-repeat bg-contain hover:bg-[url(../resources/interactivities/img/button-bg-hover.png)] min-w-24 font-semibold text-lg print:hidden"
+          id="btn-reset"
+        >
+          Reset
+        </button>
+        <button
+          class="py-2 px-4 bg-[url(../resources/interactivities/img/button-bg.png)] bg-center bg-no-repeat bg-contain hover:bg-[url(../resources/interactivities/img/button-bg-hover.png)] min-w-24 font-semibold text-lg print:hidden"
+          onclick="window.print()"
+        >
+          Print
+        </button>
+      </footer>
+    </div>
+
+    <div class="hidden">
+      <audio id="audio-intro">
+        <source src="audio/ch_7_6.mp3" type="audio/mp3" />
+      </audio>
+      <audio id="audio-clap">
+        <source src="../../audio/welldone.wav" type="audio/wav" />
+      </audio>
+    </div>
+
+    <script src="./js/satq.js"></script>
+  </body>
+</html>
